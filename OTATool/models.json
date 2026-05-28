@@ -539,6 +539,16 @@
           "name": "Reno 15c",
           "product": "PMD110",
           "nvid": "97"
+        },
+        {
+          "name": "Reno 16",
+          "product": "PMM110",
+          "nvid": "97"
+        },
+        {
+          "name": "Reno 16 Pro",
+          "product": "PMK110",
+          "nvid": "97"
         }
       ]
     },
@@ -1061,6 +1071,11 @@
           "nvid": "97"
         },
         {
+          "name": "A6m",
+          "product": "PLT140",
+          "nvid": "97"
+        },
+        {
           "name": "A6s Pro",
           "product": "PMT110",
           "nvid": "97"
@@ -1265,6 +1280,11 @@
           "name": "Pad Mini",
           "product": "OPD2515",
           "nvid": "97"
+        },
+        {
+          "name": "Pad 6",
+          "product": "OPD2601",
+          "nvid": "97"
         }
       ]
     },
@@ -1364,6 +1384,11 @@
         {
           "name": "Watch X3",
           "product": "OWW261",
+          "nvid": "97"
+        },
+        {
+          "name": "Watch X3 Mini",
+          "product": "OWW263",
           "nvid": "97"
         }
       ]
@@ -1499,6 +1524,11 @@
           "name": "Ace 6T",
           "product": "PLR110",
           "nvid": "97"
+        },
+        {
+          "name": "Ace 6 至尊版",
+          "product": "PMB110",
+          "nvid": "97"
         }
       ]
     },
@@ -1564,6 +1594,11 @@
         {
           "name": "Pad 2 Pro",
           "product": "OPD2413",
+          "nvid": "97"
+        },
+        {
+          "name": "Pad 3 Pro",
+          "product": "OPD2513",
           "nvid": "97"
         }
       ]
