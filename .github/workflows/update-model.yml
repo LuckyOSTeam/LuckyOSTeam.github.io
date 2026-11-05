@@ -16,6 +16,8 @@ on:
 jobs:
   update-model:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout
@@ -37,9 +39,8 @@ jobs:
         run: echo "time=$(date +%F%T | sed 's/-//g; s/://g;')" >> $GITHUB_OUTPUT
 
       - name: Automatic Releases
-        uses: marvinpinto/action-automatic-releases@v1.2.1
+        uses: softprops/action-gh-release@v3
         with:
-          repo_token: "${{ secrets.ACCESS_TOKEN }}"
-          automatic_release_tag: "otatool_models"
+          tag_name: "otatool_models"
           prerelease: false
-          title: "${{ steps.date.outputs.time }}"
+          name: "${{ steps.date.outputs.time }}"
