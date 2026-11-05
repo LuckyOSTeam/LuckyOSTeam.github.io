@@ -178,6 +178,21 @@
           "name": "Find X9 Ultra 卫星通信版",
           "product": "PMA120",
           "nvid": "97"
+        },
+        {
+          "name": "Find X10",
+          "product": "PMW110",
+          "nvid": "97"
+        },
+        {
+          "name": "Find X10 E",
+          "product": "PNA110",
+          "nvid": "97"
+        },
+        {
+          "name": "Find X10 Pro Max",
+          "product": "PMX110",
+          "nvid": "97"
         }
       ]
     },
@@ -548,6 +563,11 @@
         {
           "name": "Reno 16 Pro",
           "product": "PMK110",
+          "nvid": "97"
+        },
+        {
+          "name": "Reno 全网通版",
+          "product": "PCAM00",
           "nvid": "97"
         }
       ]
@@ -1079,6 +1099,26 @@
           "name": "A6s Pro",
           "product": "PMT110",
           "nvid": "97"
+        },
+        {
+          "name": "A53 (2020) 全网通版",
+          "product": "PECM30",
+          "nvid": "97"
+        },
+        {
+          "name": "A7i",
+          "product": "PLT150",
+          "nvid": "97"
+        },
+        {
+          "name": "A7 Pro",
+          "product": "PYE110",
+          "nvid": "97"
+        },
+        {
+          "name": "A7 Pro Max",
+          "product": "PYC110",
+          "nvid": "97"
         }
       ]
     },
@@ -1214,6 +1254,26 @@
         {
           "name": "K15 Pro+",
           "product": "PMG110",
+          "nvid": "97"
+        },
+        {
+          "name": "K9x",
+          "product": "PGCM10",
+          "nvid": "97"
+        },
+        {
+          "name": "K15",
+          "product": "PYD110",
+          "nvid": "97"
+        },
+        {
+          "name": "K15s",
+          "product": "PYE130",
+          "nvid": "97"
+        },
+        {
+          "name": "K15x",
+          "product": "PLT150",
           "nvid": "97"
         }
       ]
@@ -1390,6 +1450,16 @@
           "name": "Watch X3 Mini",
           "product": "OWW263",
           "nvid": "97"
+        },
+        {
+          "name": "Watch Sport",
+          "product": "OWW235",
+          "nvid": "97"
+        },
+        {
+          "name": "Watch S2",
+          "product": "OWW265",
+          "nvid": "97"
         }
       ]
     },
@@ -1429,6 +1499,21 @@
         {
           "name": "Band 2 NFC 版",
           "product": "OBB213",
+          "nvid": "97"
+        },
+        {
+          "name": "Band 运动版 (国际版)",
+          "product": "OB19O3",
+          "nvid": "97"
+        },
+        {
+          "name": "Band 活力版",
+          "product": "OB19O7",
+          "nvid": "97"
+        },
+        {
+          "name": "Band 名侦探柯南限定版",
+          "product": "OB19O8",
           "nvid": "97"
         }
       ]
@@ -1529,6 +1614,16 @@
           "name": "Ace 6 至尊版",
           "product": "PMB110",
           "nvid": "97"
+        },
+        {
+          "name": "Ace 7",
+          "product": "PYF110",
+          "nvid": "97"
+        },
+        {
+          "name": "Ace 7 Pro",
+          "product": "PMS110",
+          "nvid": "97"
         }
       ]
     },
@@ -1543,6 +1638,16 @@
         {
           "name": "Turbo 6V",
           "product": "PLY110",
+          "nvid": "97"
+        },
+        {
+          "name": "Turbo 6X",
+          "product": "PYS110",
+          "nvid": "97"
+        },
+        {
+          "name": "Turbo 6X Pro",
+          "product": "PYR110",
           "nvid": "97"
         }
       ]
@@ -1926,6 +2031,11 @@
           "name": "15T",
           "product": "PLZ110",
           "nvid": "97"
+        },
+        {
+          "name": "16",
+          "product": "PYB110",
+          "nvid": "97"
         }
       ]
     },
@@ -2078,6 +2188,51 @@
           "name": "Q5x",
           "product": "RMX3616",
           "nvid": "97"
+        },
+        {
+          "name": "Q",
+          "product": "RMX1971",
+          "nvid": "97"
+        },
+        {
+          "name": "Q2 5G",
+          "product": "RMX2117",
+          "nvid": "97"
+        },
+        {
+          "name": "Q2 Pro 5G",
+          "product": "RMX2173",
+          "nvid": "97"
+        },
+        {
+          "name": "Q2i 5G",
+          "product": "RMX2200",
+          "nvid": "97"
+        },
+        {
+          "name": "Q3 Pro 5G",
+          "product": "RMX2205",
+          "nvid": "97"
+        },
+        {
+          "name": "Q3 Pro 狂欢版",
+          "product": "RMX3142",
+          "nvid": "97"
+        },
+        {
+          "name": "Q3i 5G",
+          "product": "RMX3042",
+          "nvid": "97"
+        },
+        {
+          "name": "Q3s",
+          "product": "RMX3461",
+          "nvid": "97"
+        },
+        {
+          "name": "Q3t",
+          "product": "RMX3462",
+          "nvid": "97"
         }
       ]
     },
@@ -2148,6 +2303,66 @@
           "name": "V70s",
           "product": "RMX3948",
           "nvid": "97"
+        },
+        {
+          "name": "V3 5G 全网通版",
+          "product": "RMX2200",
+          "nvid": "97"
+        },
+        {
+          "name": "V3 5G 运营商定制版",
+          "product": "RMX2201",
+          "nvid": "97"
+        },
+        {
+          "name": "V5 5G 全网通版",
+          "product": "RMX2111",
+          "nvid": "97"
+        },
+        {
+          "name": "V5 5G 运营商定制版",
+          "product": "RMX2112",
+          "nvid": "97"
+        },
+        {
+          "name": "V11 5G 全网通版",
+          "product": "RMX3121",
+          "nvid": "97"
+        },
+        {
+          "name": "V11 5G 运营商定制版",
+          "product": "RMX3122",
+          "nvid": "97"
+        },
+        {
+          "name": "V11s 5G",
+          "product": "RMX3125",
+          "nvid": "97"
+        },
+        {
+          "name": "V13 5G 运营商定制版",
+          "product": "RMX3043",
+          "nvid": "97"
+        },
+        {
+          "name": "V15 5G 全网通版",
+          "product": "RMX3092",
+          "nvid": "97"
+        },
+        {
+          "name": "V15 5G 运营商定制版",
+          "product": "RMX3093",
+          "nvid": "97"
+        },
+        {
+          "name": "V20",
+          "product": "RMX3610",
+          "nvid": "97"
+        },
+        {
+          "name": "V20",
+          "product": "RMX3611",
+          "nvid": "97"
         }
       ]
     },
@@ -2172,6 +2387,61 @@
         {
           "name": "X7 Pro 至尊版 5G 运营商定制版",
           "product": "RMX3116",
+          "nvid": "97"
+        },
+        {
+          "name": "X",
+          "product": "RMX1901",
+          "nvid": "97"
+        },
+        {
+          "name": "X 青春版",
+          "product": "RMX1851",
+          "nvid": "97"
+        },
+        {
+          "name": "X2",
+          "product": "RMX1991",
+          "nvid": "97"
+        },
+        {
+          "name": "X2 Pro",
+          "product": "RMX1931",
+          "nvid": "97"
+        },
+        {
+          "name": "X50 5G 全网通版",
+          "product": "RMX2051",
+          "nvid": "97"
+        },
+        {
+          "name": "X50 5G 移动版",
+          "product": "RMX2025",
+          "nvid": "97"
+        },
+        {
+          "name": "X50 Pro 5G",
+          "product": "RMX2071",
+          "nvid": "97"
+        },
+        {
+          "name": "X50 Pro 玩家版",
+          "product": "RMX2072",
+          "nvid": "97"
+        },
+        {
+          "name": "X50m 5G",
+          "product": "RMX2141",
+          "nvid": "97"
+        },
+        {
+          "name": "X50m 5G 运营商定制版",
+          "product": "RMX2142",
+          "nvid": "97"
+        },
+        {
+          "name": "X50t 5G 电信合作版",
+          "product": "RMX2052",
           "nvid": "97"
         }
       ]
@@ -2369,6 +2639,11 @@
           "name": "GT Neo8",
           "product": "RMX8899",
           "nvid": "97"
+        },
+        {
+          "name": "Neo7 Turbo / Neo7 Turbo AI版",
+          "product": "RMX5062",
+          "nvid": "97"
         }
       ]
     },
@@ -2533,6 +2808,16 @@
         {
           "name": "15 T",
           "product": "RMX5112",
+          "nvid": "97"
+        },
+        {
+          "name": "12x",
+          "product": "RMX3993",
+          "nvid": "97"
+        },
+        {
+          "name": "13",
+          "product": "RMX3952",
           "nvid": "97"
         }
       ]
