@@ -265,11 +265,6 @@
       "name": "Reno",
       "list": [
         {
-          "name": "Reno 全网通版",
-          "product": "PCAM00v",
-          "nvid": "97"
-        },
-        {
           "name": "Reno 移动版",
           "product": "PCAT00",
           "nvid": "97"
@@ -568,6 +563,16 @@
         {
           "name": "Reno 全网通版",
           "product": "PCAM00",
+          "nvid": "97"
+        },
+        {
+          "name": "Reno 17",
+          "product": "PYK110",
+          "nvid": "97"
+        },
+        {
+          "name": "Reno 17 Pro",
+          "product": "PND110",
           "nvid": "97"
         }
       ]
@@ -1345,6 +1350,11 @@
           "name": "Pad 6",
           "product": "OPD2601",
           "nvid": "97"
+        },
+        {
+          "name": "Pad Air 6",
+          "product": "OPD2613",
+          "nvid": "97"
         }
       ]
     },
@@ -1459,6 +1469,11 @@
         {
           "name": "Watch S2",
           "product": "OWW265",
+          "nvid": "97"
+        },
+        {
+          "name": "Watch 5",
+          "product": "OWW266",
           "nvid": "97"
         }
       ]
@@ -1648,6 +1663,16 @@
         {
           "name": "Turbo 6X Pro",
           "product": "PYR110",
+          "nvid": "97"
+        },
+        {
+          "name": "Turbo 7",
+          "product": "PYN110",
+          "nvid": "97"
+        },
+        {
+          "name": "Turbo 7 Pro",
+          "product": "PYP110",
           "nvid": "97"
         }
       ]
